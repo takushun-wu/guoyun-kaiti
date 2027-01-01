@@ -1,0 +1,5 @@
+* text=auto
+/ARPHICPL*.TXT -text
+*.otf binary
+*.ttf binary
+*.png binary
